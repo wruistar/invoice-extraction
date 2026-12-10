@@ -95,3 +95,12 @@ Tests verify US/European number parsing, deterministic arithmetic & line-item su
 
 - **Current Scope**: Processes page 1 of each PDF; single currency per document; printed text (not handwriting); typical vision API latency is 15–55 seconds per document depending on model and image size.
 - **Common Client Extensions**: Multi-page PDF table stitching, parallel async batch processing for high-volume folders, direct export to **QuickBooks Online / Xero / Google Drive / Airtable**, and n8n/Zapier watch-folder triggers.
+
+---
+
+## Related Portfolio Projects
+
+Part of **[AI Automation & Agent Engineering — Portfolio Demos](https://github.com/wruistar/ai-automation-agent-portfolio)**:
+- **A. [Inquiry Triage & Approval Agent (n8n)](https://github.com/wruistar/inquiry-triage-n8n)** — Multi-channel lead/support triage with mandatory Slack human approval gate
+- **B. [Support & Booking Agent](https://github.com/wruistar/support-booking-agent)** — FAQ-grounded Web Chat & Telegram receptionist with Basic-Auth Staff Ops dashboard
+- **C. Invoice & Receipt Extraction Pipeline** *(this repo)*
