@@ -2,6 +2,8 @@
 
 **Convert mixed PDF invoices, scanned bills, and thermal receipts into structured Excel/CSV spreadsheets—backed by deterministic financial audit checks that flag unreadable or inconsistent fields before they ever reach QuickBooks, Xero, or your ERP.**
 
+https://github.com/user-attachments/assets/1bd23095-4d2b-4f3a-bea8-8b15801b267d
+
 ![Pipeline](docs/pipeline.png)
 
 | Deliverable | Details |
