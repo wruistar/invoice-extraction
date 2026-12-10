@@ -1,0 +1,34 @@
+{
+  "document_id": "doc02",
+  "document_type": "invoice",
+  "vendor_name": "Lumen Studio GmbH",
+  "document_number": "RE-2026-1187",
+  "document_date": "2026-10-21",
+  "due_date": "2026-11-04",
+  "currency": "EUR",
+  "subtotal": 2210.0,
+  "tax": 410.4,
+  "total": 2570.4,
+  "line_items": [
+    {
+      "description": "Brand identity workshop",
+      "quantity": 1,
+      "unit_price": 1200.0,
+      "amount": 1200.0
+    },
+    {
+      "description": "Menu design",
+      "quantity": 1,
+      "unit_price": 650.0,
+      "amount": 650.0
+    },
+    {
+      "description": "Social media templates (set)",
+      "quantity": 2,
+      "unit_price": 180.0,
+      "amount": 360.0
+    }
+  ],
+  "degradation": "none",
+  "file": "samples/documents/doc02_invoice.png"
+}

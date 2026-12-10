@@ -1,0 +1,28 @@
+{
+  "document_id": "doc04",
+  "document_type": "invoice",
+  "vendor_name": "Harbour & Co. Consulting Ltd",
+  "document_number": "HC-00931",
+  "document_date": "2026-09-30",
+  "due_date": "2026-10-30",
+  "currency": "GBP",
+  "subtotal": 1852.6,
+  "tax": 370.52,
+  "total": 2223.12,
+  "line_items": [
+    {
+      "description": "Consulting - September (hours)",
+      "quantity": 18,
+      "unit_price": 95.0,
+      "amount": 1710.0
+    },
+    {
+      "description": "Travel expenses",
+      "quantity": 1,
+      "unit_price": 142.6,
+      "amount": 142.6
+    }
+  ],
+  "degradation": "none",
+  "file": "samples/documents/doc04_invoice.png"
+}

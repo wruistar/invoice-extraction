@@ -1,0 +1,40 @@
+{
+  "document_id": "doc03",
+  "document_type": "receipt",
+  "vendor_name": "Corner Market",
+  "document_number": "R-558213",
+  "document_date": "2026-11-15",
+  "due_date": null,
+  "currency": "USD",
+  "subtotal": 31.47,
+  "tax": 2.6,
+  "total": 34.07,
+  "line_items": [
+    {
+      "description": "Coffee beans 1kg",
+      "quantity": 1,
+      "unit_price": 18.99,
+      "amount": 18.99
+    },
+    {
+      "description": "Oat milk",
+      "quantity": 2,
+      "unit_price": 3.49,
+      "amount": 6.98
+    },
+    {
+      "description": "Granola bar",
+      "quantity": 3,
+      "unit_price": 1.75,
+      "amount": 5.25
+    },
+    {
+      "description": "Paper bags",
+      "quantity": 1,
+      "unit_price": 0.25,
+      "amount": 0.25
+    }
+  ],
+  "degradation": "none",
+  "file": "samples/documents/doc03_receipt.png"
+}

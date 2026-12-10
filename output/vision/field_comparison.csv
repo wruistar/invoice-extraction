@@ -1,0 +1,81 @@
+document_id,field,ground_truth,extracted,confidence,correct,flagged_low_confidence
+doc01,vendor_name,Northwind Office Supplies LLC,Northwind Office Supplies LLC,1.0,True,False
+doc01,document_number,INV-2026-0412,INV-2026-0412,1.0,True,False
+doc01,document_date,2026-11-03,2026-11-03,1.0,True,False
+doc01,due_date,2026-12-03,2026-12-03,1.0,True,False
+doc01,currency,USD,USD,1.0,True,False
+doc01,subtotal,639.75,639.75,1.0,True,False
+doc01,tax,51.18,51.18,1.0,True,False
+doc01,total,690.93,690.93,1.0,True,False
+doc02,vendor_name,Lumen Studio GmbH,Lumen Studio GmbH,1.0,True,False
+doc02,document_number,RE-2026-1187,RE-2026-1187,1.0,True,False
+doc02,document_date,2026-10-21,2026-10-21,1.0,True,False
+doc02,due_date,2026-11-04,2026-11-04,1.0,True,False
+doc02,currency,EUR,EUR,1.0,True,False
+doc02,subtotal,2210.0,2210.0,1.0,True,False
+doc02,tax,410.4,410.4,1.0,True,False
+doc02,total,2570.4,2570.4,1.0,True,False
+doc03,vendor_name,Corner Market,CORNER MARKET,1.0,True,False
+doc03,document_number,R-558213,R-558213,1.0,True,False
+doc03,document_date,2026-11-15,2026-11-15,1.0,True,False
+doc03,due_date,,,1.0,True,False
+doc03,currency,USD,USD,1.0,True,False
+doc03,subtotal,31.47,31.47,1.0,True,False
+doc03,tax,2.6,2.6,1.0,True,False
+doc03,total,34.07,34.07,1.0,True,False
+doc04,vendor_name,Harbour & Co. Consulting Ltd,Harbour & Co. Consulting Ltd,1.0,True,False
+doc04,document_number,HC-00931,HC-00931,1.0,True,False
+doc04,document_date,2026-09-30,2026-09-30,1.0,True,False
+doc04,due_date,2026-10-30,2026-10-30,1.0,True,False
+doc04,currency,GBP,GBP,1.0,True,False
+doc04,subtotal,1852.6,1852.6,1.0,True,False
+doc04,tax,370.52,370.52,1.0,True,False
+doc04,total,2223.12,2223.12,1.0,True,False
+doc05,vendor_name,The Blue Kettle Café,THE BLUE KETTLE CAFÉ,1.0,True,False
+doc05,document_number,T-10442,T-10442,1.0,True,False
+doc05,document_date,2026-12-01,2026-12-01,1.0,True,False
+doc05,due_date,,,1.0,True,False
+doc05,currency,USD,USD,1.0,True,False
+doc05,subtotal,26.5,26.5,1.0,True,False
+doc05,tax,2.68,2.68,1.0,True,False
+doc05,total,29.18,29.18,1.0,True,False
+doc06,vendor_name,Pixel Forge Web Agency,Pixel Forge Web Agency,1.0,True,False
+doc06,document_number,PF-2026-077,PF-2026-077,1.0,True,False
+doc06,document_date,2026-11-20,2026-11-20,1.0,True,False
+doc06,due_date,2026-12-20,2026-12-20,1.0,True,False
+doc06,currency,USD,USD,1.0,True,False
+doc06,subtotal,4800.0,4800.0,1.0,True,False
+doc06,tax,0.0,0.0,1.0,True,False
+doc06,total,4800.0,4800.0,1.0,True,False
+doc07,vendor_name,FixIt Hardware,FIXIT HARDWARE,1.0,True,False
+doc07,document_number,FH-77219,FH-77219,1.0,True,False
+doc07,document_date,2026-10-08,2026-10-08,1.0,True,False
+doc07,due_date,,,1.0,True,False
+doc07,currency,USD,USD,1.0,True,False
+doc07,subtotal,102.22,102.22,1.0,True,False
+doc07,tax,7.67,7.67,1.0,True,False
+doc07,total,109.89,109.89,1.0,True,False
+doc08,vendor_name,Atlas Translation Services,Atlas Translation Services,1.0,True,False
+doc08,document_number,ATS-2026-0455,ATS-2026-0455,1.0,True,False
+doc08,document_date,2026-11-11,2026-11-11,1.0,True,False
+doc08,due_date,2026-12-11,2026-12-11,1.0,True,False
+doc08,currency,EUR,EUR,1.0,True,False
+doc08,subtotal,463.0,463.0,1.0,True,False
+doc08,tax,97.23,97.23,1.0,True,False
+doc08,total,560.23,560.23,1.0,True,False
+doc09,vendor_name,Summit Fitness Equipment,Summit Fitness Equipment,0.99,True,False
+doc09,document_number,SFE-3320,SFE-3320,0.99,True,False
+doc09,document_date,2026-12-02,2026-12-02,0.99,True,False
+doc09,due_date,2027-01-01,2027-01-01,0.99,True,False
+doc09,currency,USD,USD,0.99,True,False
+doc09,subtotal,4360.0,4360.0,0.99,True,False
+doc09,tax,374.96,374.96,0.99,True,False
+doc09,total,4734.96,4734.96,0.99,True,False
+doc10,vendor_name,Boulangerie Exemple,BOULANGERIE EXEMPLE,0.99,True,False
+doc10,document_number,BE-30911,BE-30911,0.99,True,False
+doc10,document_date,2026-11-27,2026-11-27,0.99,True,False
+doc10,due_date,,,1.0,True,False
+doc10,currency,EUR,EUR,0.99,True,False
+doc10,subtotal,12.0,12.0,0.99,True,False
+doc10,tax,0.66,0.66,0.99,True,False
+doc10,total,12.66,12.66,0.99,True,False

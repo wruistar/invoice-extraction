@@ -1,0 +1,28 @@
+{
+  "document_id": "doc08",
+  "document_type": "invoice",
+  "vendor_name": "Atlas Translation Services",
+  "document_number": "ATS-2026-0455",
+  "document_date": "2026-11-11",
+  "due_date": "2026-12-11",
+  "currency": "EUR",
+  "subtotal": 463.0,
+  "tax": 97.23,
+  "total": 560.23,
+  "line_items": [
+    {
+      "description": "Translation EN>ES (words)",
+      "quantity": 4200,
+      "unit_price": 0.09,
+      "amount": 378.0
+    },
+    {
+      "description": "Proofreading",
+      "quantity": 1,
+      "unit_price": 85.0,
+      "amount": 85.0
+    }
+  ],
+  "degradation": "scan",
+  "file": "samples/documents/doc08_invoice.png"
+}

@@ -1,0 +1,11 @@
+document_id,file,extractor,document_type,vendor_name,vendor_name_conf,document_number,document_number_conf,document_date,document_date_conf,due_date,due_date_conf,currency,currency_conf,subtotal,subtotal_conf,tax,tax_conf,total,total_conf,flagged_fields,validation_notes
+doc01,doc01_invoice.png,vision-llm (openai-compatible),invoice,Northwind Office Supplies LLC,1.0,INV-2026-0412,1.0,2026-11-03,1.0,2026-12-03,1.0,USD,1.0,639.75,1.0,51.18,1.0,690.93,1.0,,
+doc02,doc02_invoice.png,vision-llm (openai-compatible),invoice,Lumen Studio GmbH,1.0,RE-2026-1187,1.0,2026-10-21,1.0,2026-11-04,1.0,EUR,1.0,2210.0,1.0,410.4,1.0,2570.4,1.0,,
+doc03,doc03_receipt.png,vision-llm (openai-compatible),receipt,CORNER MARKET,1.0,R-558213,1.0,2026-11-15,1.0,,1.0,USD,1.0,31.47,1.0,2.6,1.0,34.07,1.0,,
+doc04,doc04_invoice.png,vision-llm (openai-compatible),invoice,Harbour & Co. Consulting Ltd,1.0,HC-00931,1.0,2026-09-30,1.0,2026-10-30,1.0,GBP,1.0,1852.6,1.0,370.52,1.0,2223.12,1.0,,
+doc05,doc05_receipt.png,vision-llm (openai-compatible),receipt,THE BLUE KETTLE CAFÉ,1.0,T-10442,1.0,2026-12-01,1.0,,1.0,USD,1.0,26.5,1.0,2.68,1.0,29.18,1.0,,
+doc06,doc06_invoice.png,vision-llm (openai-compatible),invoice,Pixel Forge Web Agency,1.0,PF-2026-077,1.0,2026-11-20,1.0,2026-12-20,1.0,USD,1.0,4800.0,1.0,0.0,1.0,4800.0,1.0,,
+doc07,doc07_receipt.png,vision-llm (openai-compatible),receipt,FIXIT HARDWARE,1.0,FH-77219,1.0,2026-10-08,1.0,,1.0,USD,1.0,102.22,1.0,7.67,1.0,109.89,1.0,,
+doc08,doc08_invoice.png,vision-llm (openai-compatible),invoice,Atlas Translation Services,1.0,ATS-2026-0455,1.0,2026-11-11,1.0,2026-12-11,1.0,EUR,1.0,463.0,1.0,97.23,1.0,560.23,1.0,,
+doc09,doc09_invoice.png,vision-llm (openai-compatible),invoice,Summit Fitness Equipment,0.99,SFE-3320,0.99,2026-12-02,0.99,2027-01-01,0.99,USD,0.99,4360.0,0.99,374.96,0.99,4734.96,0.99,,
+doc10,doc10_receipt.png,vision-llm (openai-compatible),receipt,BOULANGERIE EXEMPLE,0.99,BE-30911,0.99,2026-11-27,0.99,,1.0,EUR,0.99,12.0,0.99,0.66,0.99,12.66,0.99,,

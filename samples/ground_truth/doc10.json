@@ -1,0 +1,34 @@
+{
+  "document_id": "doc10",
+  "document_type": "receipt",
+  "vendor_name": "Boulangerie Exemple",
+  "document_number": "BE-30911",
+  "document_date": "2026-11-27",
+  "due_date": null,
+  "currency": "EUR",
+  "subtotal": 12.0,
+  "tax": 0.66,
+  "total": 12.66,
+  "line_items": [
+    {
+      "description": "Baguette",
+      "quantity": 2,
+      "unit_price": 1.3,
+      "amount": 2.6
+    },
+    {
+      "description": "Croissant",
+      "quantity": 3,
+      "unit_price": 1.4,
+      "amount": 4.2
+    },
+    {
+      "description": "Café crème",
+      "quantity": 2,
+      "unit_price": 2.6,
+      "amount": 5.2
+    }
+  ],
+  "degradation": "scan",
+  "file": "samples/documents/doc10_receipt.png"
+}

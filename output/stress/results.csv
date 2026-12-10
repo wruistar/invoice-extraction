@@ -1,0 +1,2 @@
+document_id,file,extractor,document_type,vendor_name,vendor_name_conf,document_number,document_number_conf,document_date,document_date_conf,due_date,due_date_conf,currency,currency_conf,subtotal,subtotal_conf,tax,tax_conf,total,total_conf,flagged_fields,validation_notes
+stress01,stress01_doc04_degraded.jpg,vision-llm (openai-compatible),invoice,Harbour & Co. Consulting Ltd,0.85,HC-0912,0.4,2026-01-21,0.5,2026-02-20,0.5,GBP,0.7,1750.0,0.6,350.0,0.6,2100.0,0.6,"document_number, document_date, due_date, currency, subtotal, tax, total",

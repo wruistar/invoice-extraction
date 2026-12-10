@@ -1,0 +1,13 @@
+flowchart LR
+    I["Input folder<br/>PNG / JPG / PDF"] --> P["PDF → PNG<br/>(pdftoppm, page 1)"]
+    I -- "images" --> V
+    P --> V["Vision model<br/>OpenAI-compatible<br/>value + confidence per field"]
+    V --> J["Parse JSON<br/>normalise numbers & dates"]
+    J --> C["Deterministic checks<br/>subtotal + tax − discount = total<br/>line items sum = subtotal<br/>date format, ISO currency"]
+    C --> F{"confidence < 0.8<br/>or check failed?"}
+    F -- "yes" --> FL["Flag field<br/>(highlighted in Excel)"]
+    F -- "no" --> OK["Accept value"]
+    FL --> O["results.xlsx / results.csv<br/>line_items.csv / results.json"]
+    OK --> O
+    O --> E["evaluate.py<br/>compare with ground truth<br/>accuracy_report.md"]
+    O --> BA["make_comparison.py<br/>before/after images"]

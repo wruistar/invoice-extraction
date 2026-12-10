@@ -1,0 +1,34 @@
+{
+  "document_id": "doc07",
+  "document_type": "receipt",
+  "vendor_name": "FixIt Hardware",
+  "document_number": "FH-77219",
+  "document_date": "2026-10-08",
+  "due_date": null,
+  "currency": "USD",
+  "subtotal": 102.22,
+  "tax": 7.67,
+  "total": 109.89,
+  "line_items": [
+    {
+      "description": "Wood screws 100pk",
+      "quantity": 2,
+      "unit_price": 6.49,
+      "amount": 12.98
+    },
+    {
+      "description": "Cordless drill",
+      "quantity": 1,
+      "unit_price": 79.99,
+      "amount": 79.99
+    },
+    {
+      "description": "Safety glasses",
+      "quantity": 1,
+      "unit_price": 9.25,
+      "amount": 9.25
+    }
+  ],
+  "degradation": "none",
+  "file": "samples/documents/doc07_receipt.png"
+}

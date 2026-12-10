@@ -1,0 +1,738 @@
+[
+  {
+    "document_id": "doc01",
+    "file": "doc01_invoice.png",
+    "extractor": "vision-llm (openai-compatible)",
+    "document_type": {
+      "value": "invoice",
+      "confidence": 1.0
+    },
+    "vendor_name": {
+      "value": "Northwind Office Supplies LLC",
+      "confidence": 1.0
+    },
+    "document_number": {
+      "value": "INV-2026-0412",
+      "confidence": 1.0
+    },
+    "document_date": {
+      "value": "2026-11-03",
+      "confidence": 1.0
+    },
+    "due_date": {
+      "value": "2026-12-03",
+      "confidence": 1.0
+    },
+    "currency": {
+      "value": "USD",
+      "confidence": 1.0
+    },
+    "subtotal": {
+      "value": 639.75,
+      "confidence": 1.0
+    },
+    "tax": {
+      "value": 51.18,
+      "confidence": 1.0
+    },
+    "total": {
+      "value": 690.93,
+      "confidence": 1.0
+    },
+    "discount": {
+      "value": null,
+      "confidence": 1.0
+    },
+    "line_items": [
+      {
+        "description": "A4 printer paper (box)",
+        "quantity": 12,
+        "unit_price": 24.5,
+        "amount": 294.0
+      },
+      {
+        "description": "Black toner cartridge",
+        "quantity": 3,
+        "unit_price": 89.0,
+        "amount": 267.0
+      },
+      {
+        "description": "Desk organizer",
+        "quantity": 5,
+        "unit_price": 15.75,
+        "amount": 78.75
+      }
+    ],
+    "flagged_fields": [],
+    "validation_notes": [],
+    "elapsed_s": 19.83,
+    "usage": {
+      "input_tokens": 1601,
+      "output_tokens": 769,
+      "latency_ms": 19823
+    }
+  },
+  {
+    "document_id": "doc02",
+    "file": "doc02_invoice.png",
+    "extractor": "vision-llm (openai-compatible)",
+    "document_type": {
+      "value": "invoice",
+      "confidence": 1.0
+    },
+    "vendor_name": {
+      "value": "Lumen Studio GmbH",
+      "confidence": 1.0
+    },
+    "document_number": {
+      "value": "RE-2026-1187",
+      "confidence": 1.0
+    },
+    "document_date": {
+      "value": "2026-10-21",
+      "confidence": 1.0
+    },
+    "due_date": {
+      "value": "2026-11-04",
+      "confidence": 1.0
+    },
+    "currency": {
+      "value": "EUR",
+      "confidence": 1.0
+    },
+    "subtotal": {
+      "value": 2210.0,
+      "confidence": 1.0
+    },
+    "tax": {
+      "value": 410.4,
+      "confidence": 1.0
+    },
+    "total": {
+      "value": 2570.4,
+      "confidence": 1.0
+    },
+    "discount": {
+      "value": 50.0,
+      "confidence": 1.0
+    },
+    "line_items": [
+      {
+        "description": "Brand identity workshop",
+        "quantity": 1,
+        "unit_price": 1200.0,
+        "amount": 1200.0
+      },
+      {
+        "description": "Menu design",
+        "quantity": 1,
+        "unit_price": 650.0,
+        "amount": 650.0
+      },
+      {
+        "description": "Social media templates (set)",
+        "quantity": 2,
+        "unit_price": 180.0,
+        "amount": 360.0
+      }
+    ],
+    "flagged_fields": [],
+    "validation_notes": [],
+    "elapsed_s": 32.89,
+    "usage": {
+      "input_tokens": 1591,
+      "output_tokens": 716,
+      "latency_ms": 32887
+    }
+  },
+  {
+    "document_id": "doc03",
+    "file": "doc03_receipt.png",
+    "extractor": "vision-llm (openai-compatible)",
+    "document_type": {
+      "value": "receipt",
+      "confidence": 1.0
+    },
+    "vendor_name": {
+      "value": "CORNER MARKET",
+      "confidence": 1.0
+    },
+    "document_number": {
+      "value": "R-558213",
+      "confidence": 1.0
+    },
+    "document_date": {
+      "value": "2026-11-15",
+      "confidence": 1.0
+    },
+    "due_date": {
+      "value": null,
+      "confidence": 1.0
+    },
+    "currency": {
+      "value": "USD",
+      "confidence": 1.0
+    },
+    "subtotal": {
+      "value": 31.47,
+      "confidence": 1.0
+    },
+    "tax": {
+      "value": 2.6,
+      "confidence": 1.0
+    },
+    "total": {
+      "value": 34.07,
+      "confidence": 1.0
+    },
+    "discount": {
+      "value": null,
+      "confidence": 1.0
+    },
+    "line_items": [
+      {
+        "description": "Coffee beans 1kg",
+        "quantity": 1,
+        "unit_price": null,
+        "amount": 18.99
+      },
+      {
+        "description": "Oat milk",
+        "quantity": 2,
+        "unit_price": null,
+        "amount": 6.98
+      },
+      {
+        "description": "Granola bar",
+        "quantity": 3,
+        "unit_price": null,
+        "amount": 5.25
+      },
+      {
+        "description": "Paper bags",
+        "quantity": 1,
+        "unit_price": null,
+        "amount": 0.25
+      }
+    ],
+    "flagged_fields": [],
+    "validation_notes": [],
+    "elapsed_s": 34.16,
+    "usage": {
+      "input_tokens": 1601,
+      "output_tokens": 768,
+      "latency_ms": 34155
+    }
+  },
+  {
+    "document_id": "doc04",
+    "file": "doc04_invoice.png",
+    "extractor": "vision-llm (openai-compatible)",
+    "document_type": {
+      "value": "invoice",
+      "confidence": 1.0
+    },
+    "vendor_name": {
+      "value": "Harbour & Co. Consulting Ltd",
+      "confidence": 1.0
+    },
+    "document_number": {
+      "value": "HC-00931",
+      "confidence": 1.0
+    },
+    "document_date": {
+      "value": "2026-09-30",
+      "confidence": 1.0
+    },
+    "due_date": {
+      "value": "2026-10-30",
+      "confidence": 1.0
+    },
+    "currency": {
+      "value": "GBP",
+      "confidence": 1.0
+    },
+    "subtotal": {
+      "value": 1852.6,
+      "confidence": 1.0
+    },
+    "tax": {
+      "value": 370.52,
+      "confidence": 1.0
+    },
+    "total": {
+      "value": 2223.12,
+      "confidence": 1.0
+    },
+    "discount": {
+      "value": null,
+      "confidence": 1.0
+    },
+    "line_items": [
+      {
+        "description": "Consulting - September (hours)",
+        "quantity": 18,
+        "unit_price": 95.0,
+        "amount": 1710.0
+      },
+      {
+        "description": "Travel expenses",
+        "quantity": 1,
+        "unit_price": 142.6,
+        "amount": 142.6
+      }
+    ],
+    "flagged_fields": [],
+    "validation_notes": [],
+    "elapsed_s": 38.26,
+    "usage": {
+      "input_tokens": 1591,
+      "output_tokens": 624,
+      "latency_ms": 38258
+    }
+  },
+  {
+    "document_id": "doc05",
+    "file": "doc05_receipt.png",
+    "extractor": "vision-llm (openai-compatible)",
+    "document_type": {
+      "value": "receipt",
+      "confidence": 1.0
+    },
+    "vendor_name": {
+      "value": "THE BLUE KETTLE CAFÉ",
+      "confidence": 1.0
+    },
+    "document_number": {
+      "value": "T-10442",
+      "confidence": 1.0
+    },
+    "document_date": {
+      "value": "2026-12-01",
+      "confidence": 1.0
+    },
+    "due_date": {
+      "value": null,
+      "confidence": 1.0
+    },
+    "currency": {
+      "value": "USD",
+      "confidence": 1.0
+    },
+    "subtotal": {
+      "value": 26.5,
+      "confidence": 1.0
+    },
+    "tax": {
+      "value": 2.68,
+      "confidence": 1.0
+    },
+    "total": {
+      "value": 29.18,
+      "confidence": 1.0
+    },
+    "discount": {
+      "value": null,
+      "confidence": 1.0
+    },
+    "line_items": [
+      {
+        "description": "Cappuccino",
+        "quantity": 2,
+        "unit_price": null,
+        "amount": 9.0
+      },
+      {
+        "description": "Avocado toast",
+        "quantity": 1,
+        "unit_price": null,
+        "amount": 11.0
+      },
+      {
+        "description": "Blueberry muffin",
+        "quantity": 2,
+        "unit_price": null,
+        "amount": 6.5
+      }
+    ],
+    "flagged_fields": [],
+    "validation_notes": [],
+    "elapsed_s": 54.97,
+    "usage": {
+      "input_tokens": 1601,
+      "output_tokens": 703,
+      "latency_ms": 54966
+    }
+  },
+  {
+    "document_id": "doc06",
+    "file": "doc06_invoice.png",
+    "extractor": "vision-llm (openai-compatible)",
+    "document_type": {
+      "value": "invoice",
+      "confidence": 1.0
+    },
+    "vendor_name": {
+      "value": "Pixel Forge Web Agency",
+      "confidence": 1.0
+    },
+    "document_number": {
+      "value": "PF-2026-077",
+      "confidence": 1.0
+    },
+    "document_date": {
+      "value": "2026-11-20",
+      "confidence": 1.0
+    },
+    "due_date": {
+      "value": "2026-12-20",
+      "confidence": 1.0
+    },
+    "currency": {
+      "value": "USD",
+      "confidence": 1.0
+    },
+    "subtotal": {
+      "value": 4800.0,
+      "confidence": 1.0
+    },
+    "tax": {
+      "value": 0.0,
+      "confidence": 1.0
+    },
+    "total": {
+      "value": 4800.0,
+      "confidence": 1.0
+    },
+    "discount": {
+      "value": null,
+      "confidence": 1.0
+    },
+    "line_items": [
+      {
+        "description": "Website redesign - discovery",
+        "quantity": 1,
+        "unit_price": 800.0,
+        "amount": 800.0
+      },
+      {
+        "description": "UI design (pages)",
+        "quantity": 6,
+        "unit_price": 150.0,
+        "amount": 900.0
+      },
+      {
+        "description": "Front-end development (hours)",
+        "quantity": 32,
+        "unit_price": 85.0,
+        "amount": 2720.0
+      },
+      {
+        "description": "Hosting setup",
+        "quantity": 1,
+        "unit_price": 120.0,
+        "amount": 120.0
+      },
+      {
+        "description": "Content migration",
+        "quantity": 1,
+        "unit_price": 260.0,
+        "amount": 260.0
+      }
+    ],
+    "flagged_fields": [],
+    "validation_notes": [],
+    "elapsed_s": 25.99,
+    "usage": {
+      "input_tokens": 1601,
+      "output_tokens": 896,
+      "latency_ms": 25983
+    }
+  },
+  {
+    "document_id": "doc07",
+    "file": "doc07_receipt.png",
+    "extractor": "vision-llm (openai-compatible)",
+    "document_type": {
+      "value": "receipt",
+      "confidence": 1.0
+    },
+    "vendor_name": {
+      "value": "FIXIT HARDWARE",
+      "confidence": 1.0
+    },
+    "document_number": {
+      "value": "FH-77219",
+      "confidence": 1.0
+    },
+    "document_date": {
+      "value": "2026-10-08",
+      "confidence": 1.0
+    },
+    "due_date": {
+      "value": null,
+      "confidence": 1.0
+    },
+    "currency": {
+      "value": "USD",
+      "confidence": 1.0
+    },
+    "subtotal": {
+      "value": 102.22,
+      "confidence": 1.0
+    },
+    "tax": {
+      "value": 7.67,
+      "confidence": 1.0
+    },
+    "total": {
+      "value": 109.89,
+      "confidence": 1.0
+    },
+    "discount": {
+      "value": null,
+      "confidence": 1.0
+    },
+    "line_items": [
+      {
+        "description": "Wood screws 100pk",
+        "quantity": 2,
+        "unit_price": null,
+        "amount": 12.98
+      },
+      {
+        "description": "Cordless drill",
+        "quantity": 1,
+        "unit_price": null,
+        "amount": 79.99
+      },
+      {
+        "description": "Safety glasses",
+        "quantity": 1,
+        "unit_price": null,
+        "amount": 9.25
+      }
+    ],
+    "flagged_fields": [],
+    "validation_notes": [],
+    "elapsed_s": 26.23,
+    "usage": {
+      "input_tokens": 1601,
+      "output_tokens": 768,
+      "latency_ms": 26226
+    }
+  },
+  {
+    "document_id": "doc08",
+    "file": "doc08_invoice.png",
+    "extractor": "vision-llm (openai-compatible)",
+    "document_type": {
+      "value": "invoice",
+      "confidence": 1.0
+    },
+    "vendor_name": {
+      "value": "Atlas Translation Services",
+      "confidence": 1.0
+    },
+    "document_number": {
+      "value": "ATS-2026-0455",
+      "confidence": 1.0
+    },
+    "document_date": {
+      "value": "2026-11-11",
+      "confidence": 1.0
+    },
+    "due_date": {
+      "value": "2026-12-11",
+      "confidence": 1.0
+    },
+    "currency": {
+      "value": "EUR",
+      "confidence": 1.0
+    },
+    "subtotal": {
+      "value": 463.0,
+      "confidence": 1.0
+    },
+    "tax": {
+      "value": 97.23,
+      "confidence": 1.0
+    },
+    "total": {
+      "value": 560.23,
+      "confidence": 1.0
+    },
+    "discount": {
+      "value": null,
+      "confidence": 1.0
+    },
+    "line_items": [
+      {
+        "description": "Translation EN>ES (words)",
+        "quantity": 4200,
+        "unit_price": 0.09,
+        "amount": 378.0
+      },
+      {
+        "description": "Proofreading",
+        "quantity": 1,
+        "unit_price": 85.0,
+        "amount": 85.0
+      }
+    ],
+    "flagged_fields": [],
+    "validation_notes": [],
+    "elapsed_s": 39.38,
+    "usage": {
+      "input_tokens": 1591,
+      "output_tokens": 702,
+      "latency_ms": 39354
+    }
+  },
+  {
+    "document_id": "doc09",
+    "file": "doc09_invoice.png",
+    "extractor": "vision-llm (openai-compatible)",
+    "document_type": {
+      "value": "invoice",
+      "confidence": 0.99
+    },
+    "vendor_name": {
+      "value": "Summit Fitness Equipment",
+      "confidence": 0.99
+    },
+    "document_number": {
+      "value": "SFE-3320",
+      "confidence": 0.99
+    },
+    "document_date": {
+      "value": "2026-12-02",
+      "confidence": 0.99
+    },
+    "due_date": {
+      "value": "2027-01-01",
+      "confidence": 0.99
+    },
+    "currency": {
+      "value": "USD",
+      "confidence": 0.99
+    },
+    "subtotal": {
+      "value": 4360.0,
+      "confidence": 0.99
+    },
+    "tax": {
+      "value": 374.96,
+      "confidence": 0.99
+    },
+    "total": {
+      "value": 4734.96,
+      "confidence": 0.99
+    },
+    "discount": {
+      "value": null,
+      "confidence": 1.0
+    },
+    "line_items": [
+      {
+        "description": "Treadmill T-200",
+        "quantity": 2,
+        "unit_price": 1450.0,
+        "amount": 2900.0
+      },
+      {
+        "description": "Adjustable dumbbell set",
+        "quantity": 4,
+        "unit_price": 320.0,
+        "amount": 1280.0
+      },
+      {
+        "description": "Delivery & installation",
+        "quantity": 1,
+        "unit_price": 180.0,
+        "amount": 180.0
+      }
+    ],
+    "flagged_fields": [],
+    "validation_notes": [],
+    "elapsed_s": 16.22,
+    "usage": {
+      "input_tokens": 1601,
+      "output_tokens": 831,
+      "latency_ms": 16213
+    }
+  },
+  {
+    "document_id": "doc10",
+    "file": "doc10_receipt.png",
+    "extractor": "vision-llm (openai-compatible)",
+    "document_type": {
+      "value": "receipt",
+      "confidence": 0.99
+    },
+    "vendor_name": {
+      "value": "BOULANGERIE EXEMPLE",
+      "confidence": 0.99
+    },
+    "document_number": {
+      "value": "BE-30911",
+      "confidence": 0.99
+    },
+    "document_date": {
+      "value": "2026-11-27",
+      "confidence": 0.99
+    },
+    "due_date": {
+      "value": null,
+      "confidence": 1.0
+    },
+    "currency": {
+      "value": "EUR",
+      "confidence": 0.99
+    },
+    "subtotal": {
+      "value": 12.0,
+      "confidence": 0.99
+    },
+    "tax": {
+      "value": 0.66,
+      "confidence": 0.99
+    },
+    "total": {
+      "value": 12.66,
+      "confidence": 0.99
+    },
+    "discount": {
+      "value": null,
+      "confidence": 1.0
+    },
+    "line_items": [
+      {
+        "description": "Baguette",
+        "quantity": 2,
+        "unit_price": null,
+        "amount": 2.6
+      },
+      {
+        "description": "Croissant",
+        "quantity": 3,
+        "unit_price": null,
+        "amount": 4.2
+      },
+      {
+        "description": "Café crème",
+        "quantity": 2,
+        "unit_price": null,
+        "amount": 5.2
+      }
+    ],
+    "flagged_fields": [],
+    "validation_notes": [],
+    "elapsed_s": 30.22,
+    "usage": {
+      "input_tokens": 1591,
+      "output_tokens": 682,
+      "latency_ms": 30188
+    }
+  }
+]

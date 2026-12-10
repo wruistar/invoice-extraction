@@ -1,0 +1,46 @@
+{
+  "document_id": "doc06",
+  "document_type": "invoice",
+  "vendor_name": "Pixel Forge Web Agency",
+  "document_number": "PF-2026-077",
+  "document_date": "2026-11-20",
+  "due_date": "2026-12-20",
+  "currency": "USD",
+  "subtotal": 4800.0,
+  "tax": 0.0,
+  "total": 4800.0,
+  "line_items": [
+    {
+      "description": "Website redesign - discovery",
+      "quantity": 1,
+      "unit_price": 800.0,
+      "amount": 800.0
+    },
+    {
+      "description": "UI design (pages)",
+      "quantity": 6,
+      "unit_price": 150.0,
+      "amount": 900.0
+    },
+    {
+      "description": "Front-end development (hours)",
+      "quantity": 32,
+      "unit_price": 85.0,
+      "amount": 2720.0
+    },
+    {
+      "description": "Hosting setup",
+      "quantity": 1,
+      "unit_price": 120.0,
+      "amount": 120.0
+    },
+    {
+      "description": "Content migration",
+      "quantity": 1,
+      "unit_price": 260.0,
+      "amount": 260.0
+    }
+  ],
+  "degradation": "none",
+  "file": "samples/documents/doc06_invoice.png"
+}

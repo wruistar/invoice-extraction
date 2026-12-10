@@ -1,0 +1,77 @@
+[
+  {
+    "document_id": "stress01",
+    "file": "stress01_doc04_degraded.jpg",
+    "extractor": "vision-llm (openai-compatible)",
+    "document_type": {
+      "value": "invoice",
+      "confidence": 0.95
+    },
+    "vendor_name": {
+      "value": "Harbour & Co. Consulting Ltd",
+      "confidence": 0.85
+    },
+    "document_number": {
+      "value": "HC-0912",
+      "confidence": 0.4
+    },
+    "document_date": {
+      "value": "2026-01-21",
+      "confidence": 0.5
+    },
+    "due_date": {
+      "value": "2026-02-20",
+      "confidence": 0.5
+    },
+    "currency": {
+      "value": "GBP",
+      "confidence": 0.7
+    },
+    "subtotal": {
+      "value": 1750.0,
+      "confidence": 0.6
+    },
+    "tax": {
+      "value": 350.0,
+      "confidence": 0.6
+    },
+    "total": {
+      "value": 2100.0,
+      "confidence": 0.6
+    },
+    "discount": {
+      "value": null,
+      "confidence": 1.0
+    },
+    "line_items": [
+      {
+        "description": "Consulting - Discovery Phase",
+        "quantity": 10,
+        "unit_price": 150.0,
+        "amount": 1500.0
+      },
+      {
+        "description": "Travel expenses",
+        "quantity": 1,
+        "unit_price": 250.0,
+        "amount": 250.0
+      }
+    ],
+    "flagged_fields": [
+      "document_number",
+      "document_date",
+      "due_date",
+      "currency",
+      "subtotal",
+      "tax",
+      "total"
+    ],
+    "validation_notes": [],
+    "elapsed_s": 14.21,
+    "usage": {
+      "input_tokens": 1601,
+      "output_tokens": 1044,
+      "latency_ms": 14199
+    }
+  }
+]

@@ -1,0 +1,488 @@
+[
+  {
+    "document_id": "doc01",
+    "file": "doc01_invoice.png",
+    "extractor": "mock-text-layer",
+    "document_type": {
+      "value": "invoice",
+      "confidence": 0.8
+    },
+    "vendor_name": {
+      "value": "Northwind Office Supplies LLC",
+      "confidence": 0.8
+    },
+    "document_number": {
+      "value": "INV-2026-0412",
+      "confidence": 0.8
+    },
+    "document_date": {
+      "value": "2026-11-03",
+      "confidence": 0.8
+    },
+    "due_date": {
+      "value": "2026-12-03",
+      "confidence": 0.8
+    },
+    "currency": {
+      "value": "USD",
+      "confidence": 0.9
+    },
+    "subtotal": {
+      "value": 639.75,
+      "confidence": 0.8
+    },
+    "tax": {
+      "value": 51.18,
+      "confidence": 0.8
+    },
+    "total": {
+      "value": 690.93,
+      "confidence": 0.8
+    },
+    "line_items": [],
+    "flagged_fields": [],
+    "validation_notes": [],
+    "elapsed_s": 0.01,
+    "usage": {
+      "latency_ms": 0
+    }
+  },
+  {
+    "document_id": "doc02",
+    "file": "doc02_invoice.png",
+    "extractor": "mock-text-layer",
+    "document_type": {
+      "value": "invoice",
+      "confidence": 0.8
+    },
+    "vendor_name": {
+      "value": "Lumen Studio GmbH",
+      "confidence": 0.8
+    },
+    "document_number": {
+      "value": "RE-2026-1187",
+      "confidence": 0.8
+    },
+    "document_date": {
+      "value": "2026-10-21",
+      "confidence": 0.8
+    },
+    "due_date": {
+      "value": "2026-11-04",
+      "confidence": 0.8
+    },
+    "currency": {
+      "value": "EUR",
+      "confidence": 0.9
+    },
+    "subtotal": {
+      "value": 2210.0,
+      "confidence": 0.5
+    },
+    "tax": {
+      "value": 410.4,
+      "confidence": 0.5
+    },
+    "total": {
+      "value": 2570.4,
+      "confidence": 0.5
+    },
+    "line_items": [],
+    "flagged_fields": [
+      "subtotal",
+      "tax",
+      "total"
+    ],
+    "validation_notes": [
+      "arithmetic mismatch: subtotal 2210.0 + tax 410.4 != total 2570.4"
+    ],
+    "elapsed_s": 0.01,
+    "usage": {
+      "latency_ms": 0
+    }
+  },
+  {
+    "document_id": "doc03",
+    "file": "doc03_receipt.png",
+    "extractor": "mock-text-layer",
+    "document_type": {
+      "value": "receipt",
+      "confidence": 0.8
+    },
+    "vendor_name": {
+      "value": "CORNER MARKET",
+      "confidence": 0.8
+    },
+    "document_number": {
+      "value": "R-558213",
+      "confidence": 0.8
+    },
+    "document_date": {
+      "value": "2026-11-15",
+      "confidence": 0.8
+    },
+    "due_date": {
+      "value": null,
+      "confidence": 1.0
+    },
+    "currency": {
+      "value": "USD",
+      "confidence": 0.9
+    },
+    "subtotal": {
+      "value": 31.47,
+      "confidence": 0.8
+    },
+    "tax": {
+      "value": 2.6,
+      "confidence": 0.8
+    },
+    "total": {
+      "value": 34.07,
+      "confidence": 0.8
+    },
+    "line_items": [],
+    "flagged_fields": [],
+    "validation_notes": [],
+    "elapsed_s": 0.01,
+    "usage": {
+      "latency_ms": 0
+    }
+  },
+  {
+    "document_id": "doc04",
+    "file": "doc04_invoice.png",
+    "extractor": "mock-text-layer",
+    "document_type": {
+      "value": "invoice",
+      "confidence": 0.8
+    },
+    "vendor_name": {
+      "value": "Harbour & Co. Consulting Ltd",
+      "confidence": 0.8
+    },
+    "document_number": {
+      "value": "HC-00931",
+      "confidence": 0.8
+    },
+    "document_date": {
+      "value": "2026-09-30",
+      "confidence": 0.8
+    },
+    "due_date": {
+      "value": "2026-10-30",
+      "confidence": 0.8
+    },
+    "currency": {
+      "value": "GBP",
+      "confidence": 0.9
+    },
+    "subtotal": {
+      "value": 1852.6,
+      "confidence": 0.8
+    },
+    "tax": {
+      "value": 370.52,
+      "confidence": 0.8
+    },
+    "total": {
+      "value": 2223.12,
+      "confidence": 0.8
+    },
+    "line_items": [],
+    "flagged_fields": [],
+    "validation_notes": [],
+    "elapsed_s": 0.01,
+    "usage": {
+      "latency_ms": 0
+    }
+  },
+  {
+    "document_id": "doc05",
+    "file": "doc05_receipt.png",
+    "extractor": "mock-text-layer",
+    "document_type": {
+      "value": "receipt",
+      "confidence": 0.8
+    },
+    "vendor_name": {
+      "value": "THE BLUE KETTLE CAFÉ",
+      "confidence": 0.8
+    },
+    "document_number": {
+      "value": "T-10442",
+      "confidence": 0.8
+    },
+    "document_date": {
+      "value": "2026-12-01",
+      "confidence": 0.8
+    },
+    "due_date": {
+      "value": null,
+      "confidence": 1.0
+    },
+    "currency": {
+      "value": "USD",
+      "confidence": 0.9
+    },
+    "subtotal": {
+      "value": 26.5,
+      "confidence": 0.8
+    },
+    "tax": {
+      "value": 2.68,
+      "confidence": 0.8
+    },
+    "total": {
+      "value": 29.18,
+      "confidence": 0.8
+    },
+    "line_items": [],
+    "flagged_fields": [],
+    "validation_notes": [],
+    "elapsed_s": 0.01,
+    "usage": {
+      "latency_ms": 0
+    }
+  },
+  {
+    "document_id": "doc06",
+    "file": "doc06_invoice.png",
+    "extractor": "mock-text-layer",
+    "document_type": {
+      "value": "invoice",
+      "confidence": 0.8
+    },
+    "vendor_name": {
+      "value": "Pixel Forge Web Agency",
+      "confidence": 0.8
+    },
+    "document_number": {
+      "value": "PF-2026-077",
+      "confidence": 0.8
+    },
+    "document_date": {
+      "value": "2026-11-20",
+      "confidence": 0.8
+    },
+    "due_date": {
+      "value": "2026-12-20",
+      "confidence": 0.8
+    },
+    "currency": {
+      "value": "USD",
+      "confidence": 0.9
+    },
+    "subtotal": {
+      "value": 4800.0,
+      "confidence": 0.8
+    },
+    "tax": {
+      "value": 0.0,
+      "confidence": 0.8
+    },
+    "total": {
+      "value": 4800.0,
+      "confidence": 0.8
+    },
+    "line_items": [],
+    "flagged_fields": [],
+    "validation_notes": [],
+    "elapsed_s": 0.01,
+    "usage": {
+      "latency_ms": 0
+    }
+  },
+  {
+    "document_id": "doc07",
+    "file": "doc07_receipt.png",
+    "extractor": "mock-text-layer",
+    "document_type": {
+      "value": "receipt",
+      "confidence": 0.8
+    },
+    "vendor_name": {
+      "value": "FIXIT HARDWARE",
+      "confidence": 0.8
+    },
+    "document_number": {
+      "value": "FH-77219",
+      "confidence": 0.8
+    },
+    "document_date": {
+      "value": "2026-10-08",
+      "confidence": 0.8
+    },
+    "due_date": {
+      "value": null,
+      "confidence": 1.0
+    },
+    "currency": {
+      "value": "USD",
+      "confidence": 0.9
+    },
+    "subtotal": {
+      "value": 102.22,
+      "confidence": 0.8
+    },
+    "tax": {
+      "value": 7.67,
+      "confidence": 0.8
+    },
+    "total": {
+      "value": 109.89,
+      "confidence": 0.8
+    },
+    "line_items": [],
+    "flagged_fields": [],
+    "validation_notes": [],
+    "elapsed_s": 0.01,
+    "usage": {
+      "latency_ms": 0
+    }
+  },
+  {
+    "document_id": "doc08",
+    "file": "doc08_invoice.png",
+    "extractor": "mock-text-layer",
+    "document_type": {
+      "value": "invoice",
+      "confidence": 0.8
+    },
+    "vendor_name": {
+      "value": "Atlas Translation Services",
+      "confidence": 0.8
+    },
+    "document_number": {
+      "value": "ATS-2026-0455",
+      "confidence": 0.8
+    },
+    "document_date": {
+      "value": "2026-11-11",
+      "confidence": 0.8
+    },
+    "due_date": {
+      "value": "2026-12-11",
+      "confidence": 0.8
+    },
+    "currency": {
+      "value": "EUR",
+      "confidence": 0.9
+    },
+    "subtotal": {
+      "value": 463.0,
+      "confidence": 0.8
+    },
+    "tax": {
+      "value": 97.23,
+      "confidence": 0.8
+    },
+    "total": {
+      "value": 560.23,
+      "confidence": 0.8
+    },
+    "line_items": [],
+    "flagged_fields": [],
+    "validation_notes": [],
+    "elapsed_s": 0.01,
+    "usage": {
+      "latency_ms": 0
+    }
+  },
+  {
+    "document_id": "doc09",
+    "file": "doc09_invoice.png",
+    "extractor": "mock-text-layer",
+    "document_type": {
+      "value": "invoice",
+      "confidence": 0.8
+    },
+    "vendor_name": {
+      "value": "Summit Fitness Equipment",
+      "confidence": 0.8
+    },
+    "document_number": {
+      "value": "SFE-3320",
+      "confidence": 0.8
+    },
+    "document_date": {
+      "value": "2026-12-02",
+      "confidence": 0.8
+    },
+    "due_date": {
+      "value": "2027-01-01",
+      "confidence": 0.8
+    },
+    "currency": {
+      "value": "USD",
+      "confidence": 0.9
+    },
+    "subtotal": {
+      "value": 4360.0,
+      "confidence": 0.8
+    },
+    "tax": {
+      "value": 374.96,
+      "confidence": 0.8
+    },
+    "total": {
+      "value": 4734.96,
+      "confidence": 0.8
+    },
+    "line_items": [],
+    "flagged_fields": [],
+    "validation_notes": [],
+    "elapsed_s": 0.01,
+    "usage": {
+      "latency_ms": 0
+    }
+  },
+  {
+    "document_id": "doc10",
+    "file": "doc10_receipt.png",
+    "extractor": "mock-text-layer",
+    "document_type": {
+      "value": "receipt",
+      "confidence": 0.8
+    },
+    "vendor_name": {
+      "value": "BOULANGERIE EXEMPLE",
+      "confidence": 0.8
+    },
+    "document_number": {
+      "value": "BE-30911",
+      "confidence": 0.8
+    },
+    "document_date": {
+      "value": "2026-11-27",
+      "confidence": 0.8
+    },
+    "due_date": {
+      "value": null,
+      "confidence": 1.0
+    },
+    "currency": {
+      "value": "EUR",
+      "confidence": 0.9
+    },
+    "subtotal": {
+      "value": 12.0,
+      "confidence": 0.8
+    },
+    "tax": {
+      "value": 0.66,
+      "confidence": 0.8
+    },
+    "total": {
+      "value": 12.66,
+      "confidence": 0.8
+    },
+    "line_items": [],
+    "flagged_fields": [],
+    "validation_notes": [],
+    "elapsed_s": 0.01,
+    "usage": {
+      "latency_ms": 0
+    }
+  }
+]
